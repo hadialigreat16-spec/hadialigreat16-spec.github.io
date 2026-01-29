@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>London Bakers and Sweets</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <style>
+         body {
+            margin: 0;
+            font-weight:700;
+            background-color: #000;
+            font-family: 'Poppins', sans-serif;
+            color: #fff;
+        }
+
+        h2{
+            font-weight:700;
+        }
+
+        header {
+            background: #111;
+            padding: 15px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: gold;
+            margin: 0;
+            font-weight:700;
+        }
+
+        nav {
+            background: #222;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-weight:700;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        .slider {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+        }
+
+        .slider img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        h2 {
+            color: gold;
+            display: inline-block;
+            padding-bottom: 30px;
+            text-align: bold;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 70px;
+        }
+
+        .card {
+            background: #111;
+            border: 1px solid #333;
+            width: 250px;
+            padding: 15px;
+            border-radius: 10px;
+            justify-items: center;
+            height: auto;
+        }
+
+        .products{
+            gap: 90.5px;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .price {
+            color: gold;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        #about{
+            padding-bottom: 24px;
+        }
+
+        a.email {
+            color: gold;
+        }
+
+        .form-container {
+            width: 400px;
+            margin: 50px auto;
+            background: #000;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            background: transparent;
+            border: 0.5px solid #e68a00;
+
+        }
+
+        .hello:hover {
+            background-color: #e68a00;
+        }
+
+        .paragraph{
+            text-align: justify;
+            font-size: 18px;
+        }
+
+        .ppp{
+            font-size: 18px; 
+        }
+
+        #sweets{
+            margin-bottom: 30px;
+        }
+
+        .form-container{
+            padding-bottom: 20px;
+        }
+
+        .card:hover{
+            transform: scale(1.1);
+            cursor: pointer;
+            border: 0.5px solid #e68a00;
+        }
+
+        button{
+            margin-top: auto;
+        }
+        
+        .oo{
+            width: 180px;
+            background-color: #e68a00;
+        }
+
+        .chef-card img {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        p{
+            font-weight:700;
+        }
+
+        h3{
+            font-weight:700;
+        }
+
+        .card{
+            object-fit: cover;
+        }
+
+        .io{
+            width: 400px;
+            padding-left: 20px;
+        }
+
+        .us{
+            font-weight:700;
+        }
+
+        ::placeholder{
+            font-weight:700;
+        }
+
+        .io{
+            font-weight:700;
+        }
+
+        .oo{
+            font-weight:700;
+        }
+
+        button{
+            font-weight:700;
+        }
+
+    .oo{
+    margin-top: 20px;
+}
+
+button i{
+    color: white;
+    margin-right: 8px;
+}
+
+.contact_us_form{
+    width: 900px;
+}
+    </style>
+</head>
+<body>
+
+<!-- header -->
+<header>
+    <h1><i class="fa-solid fa-crown"></i> Crown Crumbs Bakery</h1>
+
+</header>
+
+<!-- navbar -->
+<nav>
+    <a href="#about"><i class="fa-solid fa-circle-info"></i> About Us</a>
+    <a href="#chef"><i class="fa-solid fa-utensils"></i> Chef</a>
+    <a href="#sweets"><i class="fa-solid fa-candy-cane"></i> Sweets</a>
+    <a href="#bakery"><i class="fa-solid fa-bread-slice"></i> Bakery</a>
+    <a href="#gift"><i class="fa-solid fa-gift"></i> Gift Hampers</a>
+    <a href="#contact"><i class="fa-solid fa-phone"></i> Contact</a>
+</nav>
+
+
+<!-- sliders -->
+<div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="slider1.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="slider2.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="slider3.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- about us -->
+<section id="about">
+    <center><h2><i class="fa-solid fa-circle-info"></i> About Us</h2></center>
+    <center><p class="paragraph">
+        London Bakers and Sweets is a premium bakery and sweets shop offering
+        a wide variety of delicious traditional and modern treats.
+        We have been serving customers with quality products for many years.
+        Our sweets shop is a place where tradition, taste, and happiness come together. We offer a wide variety of freshly made sweets prepared with quality ingredients and lots of care, inspired by classic recipes and modern flavors. Whether you're celebrating a special occasion or simply treating yourself, we believe every bite should feel special. Our goal is to bring smiles to our customers by sharing delicious sweets that create sweet memories for everyone.
+    </p>
+    </center>
+    <p class="ppp">
+        <strong>Past Events:</strong> Food Festivals, Wedding Exhibitions  
+        <br>
+        <strong>Upcoming Events:</strong> Holiday Special Sales & New Product Launches
+    </p>
+</section>
+
+<!-- chef section -->
+<section class="chef-section" id="chef">
+        <div class="chef-card">
+            <div class="ppp">
+            <center><h2><i class="fa-solid fa-utensils"></i> Our Chef</h2></center>
+
+            <img src="images-removebg-preview.png" alt="Chef Anna">
+            <h2><i class="fa-solid fa-user-chef"></i> Chef Anna</h2>
+            <p>With over 10 years of experience in dessert artistry, Chef Anna creates heavenly sweets that are as beautiful as they are delicious. Her passion for chocolate and pastries is unmatched.</p>
+        </div>
+        </div>
+
+        <div class="ppp">
+        <div class="chef-card">
+            <img src="download__6_-removebg-preview.png" alt="Chef Marco">
+            <h2><i class="fa-solid fa-user-chef"></i> Chef Marco</h2>
+            <p>Specializing in traditional and fusion desserts, Chef Marco brings a unique twist to every recipe. His dedication to quality ingredients ensures every bite is unforgettable.</p>
+        </div>
+        </div>
+</section>
+
+<!-- products sweets -->
+<section id="sweets">
+    <center><h2><i class="fa-solid fa-candy-cane"></i> Products Sweets</h2></center>
+    <div class="products">
+        <div class="card">
+            <img src="download-removebg-preview (2).png">
+            <h3>Chocolate Fudge</h3>
+            <p>Ingredients: Cocoa, Milk, Sugar</p>
+            <p>Nutrition: 250 kcal</p>
+            <p>Weight: 500g</p>
+            <p class="price">$10</p> <button class="hello"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+        </div>
+
+        <div class="card">
+            <img src="kaju_katli-removebg-preview.png">
+            <h3>Kaju Katli</h3>
+            <p>Ingredients: Cocoa, Milk, Sugar</p>
+            <p>Nutrition: 250 kcal</p>
+            <p>Weight: 900g</p>
+            <p class="price">$10</p> <button class="hello"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+        </div>
+
+        <div class="card">
+            <img src="download__4_-removebg-preview.png">
+            <h3>Donuts</h3>
+            <p>Ingredients: Cocoa, Milk, Sugar</p>
+            <p>Nutrition: 250 kcal</p>
+            <p>Weight: 1000g</p>
+            <p class="price">$10</p> <button class="hello"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+        </div>
+
+        <div class="card">
+            <img src="download__8_-removebg-preview.png">
+            <h3>Chocolate Busket</h3>
+            <p>Ingredients: Chocolates</p>
+            <p>Nutrition: 300 kcal</p>
+            <p>Weight: 800g</p>
+            <p class="price">$15</p> <button class="hello"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- product bakery -->
+<section id="bakery">
+    <center><h2><i class="fa-solid fa-bread-slice"></i> Products Bakery</h2></center>
+    <div class="products">
+        <div class="card">
+            <img src="chocolate_cake-removebg-preview.png">
+            <h3>Chocolate Cake</h3>
+            <p>Ingredients: Flour, Cocoa, Eggs</p>
+            <p>Nutrition: 350 kcal</p>
+            <p>Weight: 1200g</p>
+            <p class="price">$20</p> <button class="hello"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+        </div>
+
+        <div class="card">
+            <img src="Biscuit.chocolate.png">
+            <h3>Biscuit</h3>
+            <p>Ingredients: Flour, Cocoa, Eggs</p>
+            <p>Nutrition: 350 kcal</p>
+            <p>Weight: 1kg</p>
+            <p class="price">$20</p> <button class="hello"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+        </div>
+
+        <div class="card">
+            <img src="fresh bread.png">
+            <h3>Fresh Bread</h3>
+            <p>Ingredients: Wheat Flour, Yeast</p>
+            <p>Nutrition: 180 kcal</p>
+            <p>Weight: 400g</p>
+            <p class="price">$5</p> <button class="hello"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+        </div>
+
+            <div class="card">
+            <img src="butter_crooisstant-removebg-preview.png">
+            <h3>Butter Crooisstant</h3>
+            <p>Ingredients: Wheat Flour, Yeast</p>
+            <p>Nutrition: 180 kcal</p>
+            <p>Weight: 400g</p>
+            <p class="price">$5</p> <button class="hello"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- gift Hampers -->
+<section id="gift">
+    <center><h2><i class="fa-solid fa-gift"></i> Gift Hampers</h2></center>
+    <div class="products">
+        <div class="card">
+            <img src="Festival_Special_Hamper-removebg-preview.png">
+            <h3>Festival Special Hampers</h3>
+            <p>Includes: Sweets & Cookies</p>
+            <p>Weight: 2kg</p>
+            <p class="price">$30</p> <button class="hello"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+        </div>
+
+            <div class="card">
+            <img src="Bakery_Delight_Box-removebg-preview.png">
+            <h3>Bakery Delight Box</h3>
+            <p>Includes: Sweets & Cookies</p>
+            <p>Weight: 2kg</p>
+            <p class="price">$30</p> <button class="hello"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+        </div>
+
+            <div class="card">
+            <img src="Prenium gift box.png">
+            <h3>Premium Gift Box</h3>
+            <p>Includes: Sweets & Gifts</p>
+            <p>Weight: 2.5kg</p>
+            <p class="price">$30</p> <button class="hello"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+        </div>
+
+            <div class="card">
+            <img src="Gift box for birthday.png">
+            <h3>Gift Box For Birthday</h3>
+            <p>Includes: Sweets</p>
+            <p>Weight: 1.5kg</p>
+            <p class="price">$30</p> <button class="hello"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- contact us -->
+ <center>
+ <section class="us" id="contact">
+        <center><h2><i class="fa-solid fa-phone"></i> Contact Us</h2></center>
+        <form class="About us">
+
+    <label for="" class="contact_us_form"><input type="text" placeholder="Customer Name"></label>
+
+    <label for="" class="contact_us_form"><input type="tel" placeholder="Phone Number"></label>
+
+    <label for="" class="contact_us_form"><textarea placeholder="Enter delivery address"></textarea></label>
+
+<button class="oo">Order Now</button>
+    </section>
+</center>
+
+<!-- footer -->
+<footer>
+    <p>Aptech Site Center E-Project 2026</p>
+</footer>
+
+</body>
+</html>
